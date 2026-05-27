@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "metricsearse",
+        "uuid": 4037980,
+        "checksum": "mrjw0e"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "production"
+    }
+}
